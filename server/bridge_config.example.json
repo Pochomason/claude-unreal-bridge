@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy this file to 'bridge_config.json' (gitignored) and fill in what you need. Leave a value empty (\"\") to use auto-detection. Environment variables override this file: LAB_PROJECT_DIR, LAB_UE_ROOT, LAB_UE_EXE, LAB_BUILD_BAT, LAB_EDITOR_TARGET.",
+
+  "project_dir": "",
+  "ue_root": "C:/Program Files/Epic Games/UE_5.7",
+  "ue_exe": "",
+  "build_bat": "",
+  "editor_target": ""
+}

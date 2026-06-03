@@ -1,0 +1,29 @@
+# --- Secrets: NEVER commit ---
+**/.bridge_token
+server/bridge_config.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# --- Unreal Engine build artifacts (the plugin is source-only) ---
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+*.bak
+*.bak2
+
+# --- File-protocol runtime artifacts (created in the project root at runtime) ---
+antigravity_command.json
+antigravity_response.json
+
+# --- OS / IDE ---
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
